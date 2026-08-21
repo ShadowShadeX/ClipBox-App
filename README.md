@@ -1,33 +1,56 @@
 # ClipBox
 
-Clipboard manager for Windows (Java 8+)
+مدیر کلیپ‌بورد برای ویندوز — سبک، سریع، با پشتیبانی فارسی / انگلیسی / عربی.
 
-مدیر کلیپ‌بورد برای ویندوز — سبک، سریع، با پشتیبانی فارسی.
-
-## Features
-- Clipboard history (text, link, number, code, files)
-- Photos, videos, private vault
-- Templates, projects, notes
-- Local network chat (LAN)
-- Persian / English / Arabic
-- System tray (keeps running in background)
+Clipboard manager for Windows (Java 8+).
 
 ## Download
-Use the official release zip and run `run.bat`.
 
-(Put your download link here later)
+آخرین نسخه: **[Releases / Latest](https://github.com/ShadowShadeX/ClipBox-App/releases/latest)**
+
+همه نسخه‌ها: [Releases](https://github.com/ShadowShadeX/ClipBox-App/releases)
+
+## How to run
+
+1. فایل zip را از Releases دانلود و Extract کنید  
+2. روی **`ClipBox.exe`** دوبار کلیک کنید  
+3. نیاز به **Java 8 یا بالاتر**  
+   دانلود Java: https://adoptium.net/
+
+اگر Windows هشدار داد: **More info → Run anyway**  
+(برنامه امضای شرکتی ندارد؛ ویروس نیست.)
+
+اگر `ClipBox.exe` باز نشد، می‌توانید `run.bat` را امتحان کنید.
+
+## Features
+
+- تاریخچه کلیپ‌بورد (متن، لینک، عدد، کد، فایل)
+- عکس، ویدیو، گاوصندوق با رمز
+- قالب، پروژه، یادداشت با یادآوری
+- چت روی شبکه محلی (LAN)
+- چندزبانه: فارسی / انگلیسی / عربی
+- سینی سیستم (اجرا در پس‌زمینه)
+- Premium و رزرو تبلیغ
 
 ## Requirements
-- Windows
-- Java 8 or newer
+
+- Windows 10 یا 11
+- Java 8 یا جدیدتر
+
+## Update
+
+فایل `ClipBox-new.jar` را کنار برنامه بگذارید و `update.bat` را اجرا کنید.
 
 ## About this repository
-This repo is a **public preview** for trust and visibility.
-Only launcher scripts and a small source sample are included.
-The full application is distributed as a compiled release.
+
+این مخزن برای **اعتماد و معرفی** است.  
+سورس کامل در اینجا منتشر نمی‌شود؛ برنامه از **Releases** به‌صورت کامپایل‌شده دانلود می‌شود.
 
 ## Contact
-Telegram: https://t.me/ShadowShadeX
 
-## Note
+- Telegram: https://t.me/ShadowShadeX  
+- Rubika: سرچ کنید `ShadowShadeX`
+
+## License / Note
+
 Please do not expect the complete source code in this repository.
